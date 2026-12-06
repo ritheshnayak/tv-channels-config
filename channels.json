@@ -1,0 +1,37 @@
+{
+  "selectorsToHide": [
+    "header",
+    "nav",
+    ".navbar",
+    ".site-header",
+    "#top-bar",
+    "footer",
+    "div.flex.justify-around.items-center.px-1",
+    "div.bg-gradient-to-br.from-rose-50.to-pink-100",
+    "div.container.mx-auto.px-4.pt-12",
+    "div.flex.flex-col.justify-center.gap-4.mt-8.mb-6"
+  ],
+  "channels": [
+    {
+      "number": "1",
+      "name": "Colors Kannada HD",
+      "language": "Kannada",
+      "category": "Entertainment",
+      "url": "https://dtvworld.in/live-tv/channel/colors-kannada-hd/301544"
+    },
+    {
+      "number": "2",
+      "name": "Star Suvarna HD",
+      "language": "Kannada",
+      "category": "Entertainment",
+      "url": "https://dtvworld.in/live-tv/channel/star-suvarna-hd/301974"
+    },
+    {
+      "number": "3",
+      "name": "Zee Kannada",
+      "language": "Kannada",
+      "category": "Entertainment",
+      "url": "https://dtvworld.in/live-tv/channel/zee-kannada/300318"
+    }
+  ]
+}
